@@ -16,10 +16,18 @@ Free HD art for the English GOG version of Breath of Fire IV. The gameplay, the 
 
 Skill effects still have the original look.
 
+## New in 1.1
+
+- Ryu's ponytail and white shirt are right from every side
+- Wings, hats, hair and weapons no longer look cut off at the edge (about 4,000 pictures)
+- The top of Ershin's armor turns together with the eyes
+
+**Already have 1.0?** Download only [the Update file](../../releases/latest), put it next to the Installer, start it and press **Update**.
+
 ## Install
 
-1. From the [release page](../../releases/latest), download the Installer and **all four** Part files.
-2. Unzip only the Installer. Put the four Part files next to it, still zipped.
+1. From the [release page](../../releases/latest), download the Installer, **all four** Part files and the **Update**.
+2. Unzip only the Installer. Put the Part files and the Update next to it, still zipped.
 3. Start `BoF4 HD Mod Installer.exe`, check the game folder and press **Install**. You need about 7 GB.
 4. Start the game as usual.
 
@@ -32,7 +40,7 @@ The Installer can also repair and uninstall. Uninstall gives you back the game a
 ### By hand, without the Installer
 
 1. In the game folder, rename `ddraw.dll` to `ddraw_gog.dll`.
-2. Unzip all four Part files into the game folder.
+2. Unzip all four Part files into the game folder, then the Update. Let it replace files.
 
 To remove it, delete the `HD` folder, `ddraw.dll`, `bof4hd.dll`, `hd_mod_files.txt` and `smooth.ini`, then rename `ddraw_gog.dll` back to `ddraw.dll`.
 
