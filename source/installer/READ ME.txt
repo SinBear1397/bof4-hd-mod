@@ -1,0 +1,44 @@
+Breath of Fire IV HD Mod
+========================
+New HD art for the English GOG version of Breath of Fire IV: people, monsters, places,
+battlefields, world map, menus, sharp text, portraits and smoother motion.
+The gameplay, the story, BOF4.exe and your saves are not changed.
+The new art was made with the help of AI agents.
+
+INSTALL
+1. Download five files: the Installer and Part 1, 2, 3 and 4.
+2. Unzip only the Installer. Put the four Part files (the zip files, not unzipped) next to it.
+3. Start "BoF4 HD Mod Installer.exe", check the game folder and press Install (about 7 GB).
+4. Start the game as usual.
+Windows may show a blue "Windows protected your PC" box, because the program is not signed:
+More info > Run anyway. If you do not want that, see "By hand" below.
+
+UPDATE
+Download only the small Update file, put it next to the Installer, start it and press Update.
+One update file is enough, also when you skipped some. Your settings and saves stay.
+
+REPAIR / UNINSTALL
+Repair checks every file and puts back what is missing. Uninstall gives you back the game
+as it was before.
+
+IN THE GAME
+F6 changes the smoothness (frames per second), F7 the game speed.
+
+BY HAND (without the Installer)
+1. In the game folder rename ddraw.dll to ddraw_gog.dll.
+2. Unzip all four Part files into the game folder.
+To remove it: delete the HD folder, ddraw.dll, bof4hd.dll, hd_mod_files.txt and smooth.ini,
+then rename ddraw_gog.dll back to ddraw.dll.
+
+GOOD TO KNOW
+- Made for the English version from GOG. The Steam version was not tested.
+- Skill effects still have the original look.
+- In GOG Galaxy, "Verify / Repair" puts GOG's own ddraw.dll back. Run the Installer again then.
+
+Support me at:
+YouTube  https://www.youtube.com/@bigbear3928
+Discord  https://discord.gg/zfyQtXWPjG
+Patreon  https://www.patreon.com/11930076/join
+
+Breath of Fire is a trademark of Capcom. This is a free fan mod and not connected to Capcom or GOG.
+You need your own copy of the game.

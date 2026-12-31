@@ -51,6 +51,10 @@ To remove it, delete the `HD` folder, `ddraw.dll`, `bof4hd.dll`, `hd_mod_files.t
 - In GOG Galaxy, "Verify / Repair" puts GOG's own `ddraw.dll` back. Run the Installer again then.
 - The new art was made with the help of AI agents.
 
+## Source code
+
+The code of the add-on and the installer is in [source](source).
+
 ## Support
 
 [YouTube](https://www.youtube.com/@bigbear3928) · [Discord](https://discord.gg/zfyQtXWPjG) · [Patreon](https://www.patreon.com/11930076/join)
